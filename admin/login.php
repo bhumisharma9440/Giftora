@@ -19,7 +19,12 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
         $admin = $stmt->fetch();
 
         if ($admin && password_verify($password, $admin['password_hash'])) {
+            $oldSid = session_id();
             session_regenerate_id(true);
+            $newSid = session_id();
+            // Keep any guest cart linked to this browser session intact
+            $pdo->prepare('UPDATE cart SET session_id = ? WHERE session_id = ? AND user_id IS NULL')
+                ->execute([$newSid, $oldSid]);
             $_SESSION['admin_id']   = (int)$admin['id'];
             $_SESSION['admin_name'] = $admin['full_name'];
             $_SESSION['admin_role'] = $admin['role'];

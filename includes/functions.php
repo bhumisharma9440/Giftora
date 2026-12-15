@@ -24,7 +24,21 @@ function redirect(string $path): void
 
 function formatPrice(float $amount): string
 {
-    return CURRENCY_SYMBOL . number_format($amount, 2);
+    $negative = $amount < 0;
+    $abs = number_format(abs($amount), 2, '.', '');
+    [$intPart, $decPart] = explode('.', $abs);
+
+    // Indian numbering system grouping (e.g. 1,23,456.00)
+    if (strlen($intPart) > 3) {
+        $lastThree = substr($intPart, -3);
+        $rest = substr($intPart, 0, -3);
+        $rest = preg_replace('/\B(?=(\d{2})+(?!\d))/', ',', $rest);
+        $formattedInt = $rest . ',' . $lastThree;
+    } else {
+        $formattedInt = $intPart;
+    }
+
+    return ($negative ? '-' : '') . CURRENCY_SYMBOL . $formattedInt . '.' . $decPart;
 }
 
 function effectivePrice(array $product): float

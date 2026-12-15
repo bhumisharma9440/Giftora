@@ -124,8 +124,22 @@ document.addEventListener('DOMContentLoaded', () => {
       },
       options: {
         responsive: true,
-        plugins: { legend: { display: false } },
-        scales: { y: { beginAtZero: true } }
+        plugins: {
+          legend: { display: false },
+          tooltip: {
+            callbacks: {
+              label: (ctx) => '₹' + Number(ctx.raw).toLocaleString('en-IN', { minimumFractionDigits: 2 })
+            }
+          }
+        },
+        scales: {
+          y: {
+            beginAtZero: true,
+            ticks: {
+              callback: (v) => '₹' + Number(v).toLocaleString('en-IN')
+            }
+          }
+        }
       }
     });
   }

@@ -38,7 +38,7 @@ function formatPrice(float $amount): string
         $formattedInt = $intPart;
     }
 
-    return ($negative ? '-' : '') . CURRENCY_SYMBOL . $formattedInt . '.' . $decPart;
+    return ($negative ? '-' : '') . GIFTORA_CURRENCY . $formattedInt . '.' . $decPart;
 }
 
 function effectivePrice(array $product): float

@@ -25,7 +25,7 @@ define('DB_CHARSET', 'utf8mb4');
 // Application Constants
 define('APP_NAME', 'Giftora');
 define('APP_TAGLINE', 'Online Gift Shop Management System');
-define('CURRENCY_SYMBOL', '₹');
+define('GIFTORA_CURRENCY', '₹');
 define('FREE_SHIPPING_THRESHOLD', 2499.00);
 define('STANDARD_SHIPPING_FEE', 99.00);
 

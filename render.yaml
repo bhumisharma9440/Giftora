@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: giftora-gift-shop
+    runtime: docker
+    plan: free
+    autoDeploy: true
+    healthCheckPath: /index.php

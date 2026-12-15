@@ -1,0 +1,14 @@
+# Runtime SQLite database (auto-created on first request)
+database/giftora.sqlite
+database/*.sqlite-journal
+
+# User-uploaded product images
+uploads/products/*
+!uploads/products/.gitkeep
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

@@ -1,0 +1,525 @@
+/* ============================================================================
+   GIFTORA – Cream, White & Subtle Lavender Luxury E-Commerce Theme
+   ============================================================================ */
+
+:root {
+  --cream: #FAF7F2;
+  --cream-soft: #F4EFE8;
+  --white: #FFFFFF;
+  --lavender-tint: #F3EEF8;
+  --lavender: #D8CBE8;
+  --lavender-dark: #7B5EA7;
+  --plum: #2D2235;
+  --plum-hover: #463452;
+  --rose-gold: #C48B9F;
+  --gold: #C89F5D;
+  --text-main: #2A2230;
+  --text-muted: #70657A;
+  --border-lavender: #E8DFEE;
+  --shadow-soft: 0 8px 26px rgba(45, 34, 53, 0.06);
+  --shadow-hover: 0 16px 38px rgba(45, 34, 53, 0.12);
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--cream);
+  color: var(--text-main);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .font-serif, .brand-name {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+/* Utilities */
+.text-plum { color: var(--plum) !important; }
+.text-lavender-dark { color: var(--lavender-dark) !important; }
+.bg-cream { background-color: var(--cream) !important; }
+.bg-lavender-tint { background-color: var(--lavender-tint) !important; }
+.border-lavender { border-color: var(--border-lavender) !important; }
+.border-lavender-soft { border-color: #F2ECF6 !important; }
+
+/* Buttons */
+.btn-plum {
+  background-color: var(--plum);
+  color: #FFF;
+  border: 1px solid var(--plum);
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+.btn-plum:hover, .btn-plum:focus {
+  background-color: var(--plum-hover);
+  border-color: var(--plum-hover);
+  color: #FFF;
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(45, 34, 53, 0.2);
+}
+
+.btn-plum-sm {
+  background-color: var(--plum);
+  color: #FFF;
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+.btn-plum-sm:hover {
+  background-color: var(--lavender-dark);
+  color: #FFF;
+}
+
+.btn-plum-soft {
+  background-color: var(--lavender-tint);
+  color: var(--plum);
+  font-weight: 600;
+  border: 1px solid var(--lavender);
+  transition: all 0.2s ease;
+}
+.btn-plum-soft:hover {
+  background-color: var(--plum);
+  color: #FFF;
+  border-color: var(--plum);
+}
+
+.btn-outline-plum {
+  color: var(--plum);
+  border: 1px solid var(--lavender);
+  background: var(--white);
+  font-weight: 600;
+}
+.btn-outline-plum:hover {
+  background: var(--lavender-tint);
+  border-color: var(--lavender-dark);
+  color: var(--plum);
+}
+
+.btn-lavender {
+  background-color: var(--lavender-dark);
+  color: #FFF;
+  font-weight: 600;
+}
+.btn-lavender:hover {
+  background-color: var(--plum);
+  color: #FFF;
+}
+
+/* Topbar & Navbar */
+.giftora-topbar {
+  background: var(--plum);
+  color: #F4EDF8;
+  font-size: 0.8rem;
+  letter-spacing: 0.02em;
+}
+.giftora-topbar strong {
+  color: #F2D399;
+}
+
+.giftora-navbar {
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border-lavender);
+  padding: 0.7rem 0;
+}
+
+.brand-emblem {
+  width: 40px;
+  height: 40px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--plum) 0%, var(--lavender-dark) 100%);
+  color: #FFF;
+  display: inline-grid;
+  place-items: center;
+  font-size: 1.05rem;
+  box-shadow: 0 6px 16px rgba(123, 94, 167, 0.28);
+}
+
+.brand-name {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--plum);
+  letter-spacing: -0.01em;
+}
+.brand-sub {
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--lavender-dark);
+  font-weight: 700;
+  margin-top: 2px;
+}
+
+.giftora-search {
+  max-width: 440px;
+}
+.giftora-search .input-group {
+  background: var(--cream);
+  border: 1px solid var(--border-lavender);
+  border-radius: 999px;
+  transition: all 0.2s ease;
+}
+.giftora-search .input-group:focus-within {
+  background: var(--white);
+  border-color: var(--lavender-dark);
+  box-shadow: 0 0 0 3px rgba(123, 94, 167, 0.12);
+}
+
+.nav-link {
+  font-weight: 500;
+  color: var(--text-main);
+  padding: 0.5rem 0.85rem !important;
+  border-radius: 999px;
+}
+.nav-link:hover, .nav-link.active {
+  color: var(--lavender-dark) !important;
+  background: var(--lavender-tint);
+}
+
+.nav-icon-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--cream);
+  border: 1px solid var(--border-lavender);
+  color: var(--plum);
+  display: inline-grid;
+  place-items: center;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+.nav-icon-btn:hover {
+  background: var(--lavender-tint);
+  border-color: var(--lavender-dark);
+  color: var(--lavender-dark);
+}
+.nav-badge {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background: var(--lavender-dark);
+  color: #FFF;
+  font-size: 0.7rem;
+  font-weight: 700;
+  display: grid;
+  place-items: center;
+}
+
+.giftora-dropdown {
+  border-radius: 16px;
+  min-width: 220px;
+}
+.giftora-dropdown .dropdown-item {
+  font-size: 0.9rem;
+  padding: 0.5rem 0.85rem;
+}
+.giftora-dropdown .dropdown-item:hover {
+  background: var(--lavender-tint);
+  color: var(--plum);
+}
+
+/* Hero Section */
+.hero-banner {
+  border-radius: 28px;
+  color: #FAF7F2;
+  padding: 56px 52px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: var(--shadow-hover);
+}
+.hero-banner::after {
+  content: '';
+  position: absolute;
+  width: 380px;
+  height: 380px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(242, 211, 153, 0.24) 0%, transparent 70%);
+  top: -120px;
+  right: -90px;
+  pointer-events: none;
+}
+.hero-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 6px 15px;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #F6DFB0;
+}
+.hero-glass-card {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(8px);
+  border-radius: 18px;
+  padding: 16px 18px;
+}
+
+/* Section Headers */
+.section-eyebrow {
+  font-size: 0.76rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--lavender-dark);
+}
+.section-title {
+  font-size: clamp(1.6rem, 2.5vw, 2.15rem);
+  font-weight: 600;
+  color: var(--plum);
+}
+
+/* Category Cards */
+.category-card {
+  background: var(--white);
+  border: 1px solid var(--border-lavender);
+  border-radius: 20px;
+  padding: 20px 14px;
+  text-align: center;
+  text-decoration: none;
+  color: var(--plum);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.22s ease;
+  height: 100%;
+}
+.category-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--lavender-dark);
+  background: var(--lavender-tint);
+  box-shadow: var(--shadow-soft);
+  color: var(--plum);
+}
+.category-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: 16px;
+  background: var(--lavender-tint);
+  color: var(--lavender-dark);
+  display: grid;
+  place-items: center;
+  font-size: 1.25rem;
+  transition: all 0.22s ease;
+}
+.category-card:hover .category-icon {
+  background: var(--plum);
+  color: #FFF;
+}
+
+/* Product Cards */
+.gift-card {
+  background: var(--white);
+  border-radius: 20px;
+  border: 1px solid var(--border-lavender) !important;
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.24s ease, box-shadow 0.24s ease;
+  overflow: hidden;
+}
+.gift-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-hover);
+}
+.gift-card-media {
+  background: linear-gradient(180deg, #FCF9F5 0%, var(--lavender-tint) 100%);
+  height: 220px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.gift-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+.gift-card:hover .gift-card-img {
+  transform: scale(1.05);
+}
+.gift-badges {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  display: flex;
+  gap: 6px;
+}
+.badge-discount {
+  background: var(--plum);
+  color: #FFF;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+.badge-soft {
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--lavender-dark);
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid var(--lavender);
+}
+.wishlist-toggle-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--text-muted);
+  display: grid;
+  place-items: center;
+  box-shadow: 0 4px 12px rgba(45, 34, 53, 0.1);
+  transition: all 0.2s ease;
+}
+.wishlist-toggle-btn:hover, .wishlist-toggle-btn.active {
+  color: #C84B6E;
+  transform: scale(1.08);
+}
+.gift-card-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.08rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+.gift-card-title a:hover {
+  color: var(--lavender-dark) !important;
+}
+
+/* Promo & Occasion Cards */
+.occasion-banner {
+  border-radius: 22px;
+  padding: 28px;
+  background: var(--white);
+  border: 1px solid var(--border-lavender);
+  box-shadow: var(--shadow-soft);
+  transition: all 0.22s ease;
+}
+.occasion-banner:hover {
+  transform: translateY(-3px);
+  border-color: var(--lavender-dark);
+}
+
+/* Testimonials */
+.testimonial-card {
+  background: var(--white);
+  border: 1px solid var(--border-lavender);
+  border-radius: 20px;
+  padding: 24px;
+  height: 100%;
+  box-shadow: var(--shadow-soft);
+}
+
+/* Soft Surface Cards */
+.soft-panel {
+  background: var(--white);
+  border: 1px solid var(--border-lavender);
+  border-radius: 20px;
+  box-shadow: var(--shadow-soft);
+}
+
+/* Order Tracker Steps */
+.tracker-steps {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  margin: 24px 0;
+}
+.tracker-steps::before {
+  content: '';
+  position: absolute;
+  top: 18px;
+  left: 8%;
+  right: 8%;
+  height: 3px;
+  background: var(--border-lavender);
+  z-index: 0;
+}
+.tracker-step {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  flex: 1;
+}
+.tracker-dot {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  margin: 0 auto 8px;
+  display: grid;
+  place-items: center;
+  background: var(--white);
+  border: 2px solid var(--border-lavender);
+  color: var(--text-muted);
+  font-size: 0.85rem;
+}
+.tracker-step.done .tracker-dot {
+  background: var(--plum);
+  border-color: var(--plum);
+  color: #FFF;
+}
+
+/* Footer */
+.giftora-footer {
+  background: var(--white);
+  border-top: 1px solid var(--border-lavender);
+}
+.footer-heading {
+  font-family: 'Playfair Display', Georgia, serif;
+  color: var(--plum);
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+.footer-links li {
+  margin-bottom: 8px;
+}
+.footer-links a {
+  text-decoration: none;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+.footer-links a:hover {
+  color: var(--lavender-dark);
+}
+.social-pill {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--lavender-tint);
+  color: var(--plum);
+  display: inline-grid;
+  place-items: center;
+  text-decoration: none;
+  transition: all 0.2s;
+}
+.social-pill:hover {
+  background: var(--plum);
+  color: #FFF;
+}
+
+/* Print Invoice Styling */
+@media print {
+  .no-print, .giftora-navbar, .giftora-topbar, .giftora-footer {
+    display: none !important;
+  }
+  body {
+    background: #FFF !important;
+  }
+  .soft-panel {
+    box-shadow: none !important;
+    border: 1px solid #DDD !important;
+  }
+}
+
+@media (max-width: 767px) {
+  .hero-banner {
+    padding: 32px 24px;
+  }
+}

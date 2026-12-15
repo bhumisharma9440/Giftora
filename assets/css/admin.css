@@ -1,0 +1,113 @@
+/* ============================================================================
+   GIFTORA – Admin Dashboard Stylesheet
+   ============================================================================ */
+
+:root {
+  --admin-bg: #F8F5FA;
+  --sidebar-bg: #261C2E;
+  --sidebar-hover: #3B2D47;
+  --lavender-accent: #9E7CC1;
+  --cream-card: #FFFFFF;
+  --border-soft: #E9E1EF;
+}
+
+body.admin-body {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--admin-bg);
+  color: #2A2230;
+}
+
+.admin-wrapper {
+  display: flex;
+  min-height: 100vh;
+}
+
+.admin-sidebar {
+  width: 260px;
+  background: var(--sidebar-bg);
+  color: #EDE6F2;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+}
+
+.admin-sidebar .nav-link {
+  color: rgba(237, 230, 242, 0.78);
+  padding: 10px 16px !important;
+  border-radius: 12px;
+  margin-bottom: 4px;
+  font-size: 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  transition: all 0.18s;
+}
+
+.admin-sidebar .nav-link:hover,
+.admin-sidebar .nav-link.active {
+  background: var(--sidebar-hover) !important;
+  color: #FFF !important;
+}
+
+.admin-main {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-topbar {
+  background: #FFF;
+  border-bottom: 1px solid var(--border-soft);
+  padding: 14px 28px;
+}
+
+.stat-card {
+  background: var(--cream-card);
+  border: 1px solid var(--border-soft);
+  border-radius: 18px;
+  padding: 20px;
+  box-shadow: 0 6px 20px rgba(38, 28, 46, 0.04);
+  height: 100%;
+}
+
+.stat-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  font-size: 1.15rem;
+}
+
+.admin-card {
+  background: #FFF;
+  border: 1px solid var(--border-soft);
+  border-radius: 18px;
+  box-shadow: 0 6px 20px rgba(38, 28, 46, 0.04);
+}
+
+.admin-table th {
+  font-size: 0.76rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #776A82;
+  background: #FAF7FC;
+  border-bottom-color: var(--border-soft);
+}
+
+@media (max-width: 991px) {
+  .admin-sidebar {
+    position: fixed;
+    left: -270px;
+    z-index: 1050;
+    transition: left 0.25s ease;
+  }
+  .admin-sidebar.show {
+    left: 0;
+  }
+}

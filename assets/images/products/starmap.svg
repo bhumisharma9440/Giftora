@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300">
+  <defs>
+    <radialGradient id="g" cx="50%" cy="35%" r="70%">
+      <stop offset="0%" stop-color="#FBF8F3"/>
+      <stop offset="100%" stop-color="#E9E2F2"/>
+    </radialGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#g)"/>
+  
+    <rect x="112" y="34" width="176" height="232" rx="12" fill="#CFA574"/>
+    <rect x="124" y="46" width="152" height="208" rx="6" fill="#211B31"/>
+    <circle cx="200" cy="130" r="56" fill="#2E2544" stroke="#DFB974" stroke-width="2"/>
+    <polyline points="164,124 184,104 208,118 228,98 222,146 188,154" fill="none" stroke="#DFB974" stroke-width="1.5" opacity="0.8"/>
+    <circle cx="164" cy="124" r="3.5" fill="#FAF7F2"/><circle cx="184" cy="104" r="4" fill="#F3D087"/>
+    <circle cx="208" cy="118" r="3" fill="#FAF7F2"/><circle cx="228" cy="98" r="4.2" fill="#F3D087"/>
+    <circle cx="222" cy="146" r="3" fill="#FAF7F2"/><circle cx="188" cy="154" r="3.5" fill="#F3D087"/>
+    <line x1="160" y1="212" x2="240" y2="212" stroke="#FAF7F2" stroke-width="2.5" opacity="0.8"/>
+    <line x1="176" y1="224" x2="224" y2="224" stroke="#DFB974" stroke-width="2" opacity="0.8"/>
+  
+</svg>
